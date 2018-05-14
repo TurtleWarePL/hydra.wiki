@@ -48,12 +48,13 @@ How to make money on these idea?
 In the first steps the 'Product' will be free for users. 
 
 
+to be continued...
+
 
 
 
 
  
-
 
 
 
