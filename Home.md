@@ -1,4 +1,4 @@
-                                `The Final Result - Creating Things Together`
+`The Final Result - Creating Things Together`
 
 #1
 **Problem - wasting human resources**
@@ -14,8 +14,9 @@ How they will connect?
 **What could fail?**
 - People can have too many different ideas, for example: too many projects, too few people willing to work.
 - Small number of users.
+
 **How to fix it?**
-- Advertising the Hydra idea in students community. 
+- Advertising the Hydra idea in students community, FB, 
 - Creating a useful and nice-looking product.
 
 #2 
@@ -27,6 +28,7 @@ Minimize time spent in the project. Time to work on a project is work in your fr
 
 **What could fail?**
 People could be low engaged in project, if they do (low engaged) then they will nothing achieved.
+
 **How to fix it?**
 - People should be motivated by ????their own portfolio????
 - Creating philosophy to 'Hydra' idea.
